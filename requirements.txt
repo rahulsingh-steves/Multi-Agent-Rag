@@ -1,0 +1,15 @@
+langchain
+langchain-community
+langchain-core
+langchain-chroma
+langchain-huggingface
+sentence-transformers
+langchain-groq
+langchain-text-splitters
+python-dotenv
+duckduckgo-search
+pypdf
+sentence-transformers
+langchain
+ddgs
+streamlit
